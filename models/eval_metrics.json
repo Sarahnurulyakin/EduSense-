@@ -1,0 +1,95 @@
+{
+  "dataset": {
+    "total": 5421,
+    "train": 3360,
+    "dev": 795,
+    "test": 1266,
+    "unique_reviews": 1315,
+    "num_categories": 22
+  },
+  "models": {
+    "svm": {
+      "name": "TF-IDF + Calibrated Linear SVM",
+      "accuracy": 0.7852,
+      "macro_f1": 0.599,
+      "train_seconds": 0.73,
+      "report": {
+        "negative": {
+          "precision": 0.6420765027322405,
+          "recall": 0.7057057057057057,
+          "f1-score": 0.6723891273247496,
+          "support": 333.0
+        },
+        "neutral": {
+          "precision": 0.5483870967741935,
+          "recall": 0.1619047619047619,
+          "f1-score": 0.25,
+          "support": 105.0
+        },
+        "positive": {
+          "precision": 0.85385500575374,
+          "recall": 0.8961352657004831,
+          "f1-score": 0.8744843842074249,
+          "support": 828.0
+        },
+        "accuracy": 0.7851500789889415,
+        "macro avg": {
+          "precision": 0.6814395350867247,
+          "recall": 0.5879152444369836,
+          "f1-score": 0.5989578371773915,
+          "support": 1266.0
+        },
+        "weighted avg": {
+          "precision": 0.7728152174843784,
+          "recall": 0.7851500789889415,
+          "f1-score": 0.7695328985172902,
+          "support": 1266.0
+        }
+      }
+    },
+    "minilm": {
+      "name": "all-MiniLM-L6-v2 + Logistic Regression",
+      "accuracy": 0.7599,
+      "macro_f1": 0.6431,
+      "train_seconds": 17.09,
+      "report": {
+        "negative": {
+          "precision": 0.7215568862275449,
+          "recall": 0.7237237237237237,
+          "f1-score": 0.7226386806596702,
+          "support": 333.0
+        },
+        "neutral": {
+          "precision": 0.25112107623318386,
+          "recall": 0.5333333333333333,
+          "f1-score": 0.34146341463414637,
+          "support": 105.0
+        },
+        "positive": {
+          "precision": 0.9379407616361072,
+          "recall": 0.8031400966183575,
+          "f1-score": 0.8653220559531555,
+          "support": 828.0
+        },
+        "accuracy": 0.7598736176935229,
+        "macro avg": {
+          "precision": 0.6368729080322786,
+          "recall": 0.6867323845584714,
+          "f1-score": 0.6431413837489907,
+          "support": 1266.0
+        },
+        "weighted avg": {
+          "precision": 0.8240609058080202,
+          "recall": 0.7598736176935229,
+          "f1-score": 0.7843436031006858,
+          "support": 1266.0
+        }
+      }
+    }
+  },
+  "aspect_detector": {
+    "name": "TF-IDF + Linear SVM (22 kategori)",
+    "accuracy": 0.688,
+    "train_seconds": 0.34
+  }
+}
