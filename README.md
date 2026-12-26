@@ -41,9 +41,15 @@ streamlit run agen_evaluasi_nlp/app.py
 ```
 *(Jika sudah berada di dalam folder `agen_evaluasi_nlp`, cukup jalankan `streamlit run app.py`.)*
 
-### 3. (Opsional) Fine-tuning DistilBERT sesuai notebook UTS
+### 4. (Opsional) Fine-tuning DistilBERT sesuai notebook UTS
 Jalankan di lingkungan dengan akses internet / GPU (mis. Google Colab):
 ```bash
 python -m agen_evaluasi_nlp.train_distilbert
 ```
 Hasilnya akan otomatis terdeteksi di `agen_evaluasi_nlp/models/distilbert_sentimen` dan diprioritaskan oleh agen.
+
+## Notebooks (`notebooks/`)
+
+- `notebooks/UAS_EduSense_AI_Demo.ipynb` — Notebook demo alur *NLP Agent* UAS (analisis tunggal, *occlusion*, *guardrail*, evaluasi *batch*, dan grafik perbandingan model).
+- `notebooks/CPMK_0502_UTS_NLP_Agen_Evaluasi.ipynb` — Notebook eksperimen UTS CPMK 0502 (DistilBERT *fine-tuned*).
+- `notebooks/Asesmen_CPMK0501_1237050014_Sarah_Nurul_Yakin.ipynb` — Notebook eksperimen CPMK 0501 (Word Embedding + BiLSTM & TF-IDF + Linear SVM).
